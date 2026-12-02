@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/txtAboutTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="About Application"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <ImageView
+        android:id="@+id/imgProfile"
+        android:layout_width="130dp"
+        android:layout_height="130dp"
+        android:src="@drawable/profile"
+        android:scaleType="centerCrop"
+        android:contentDescription="Developer Profile Picture"
+        android:layout_marginTop="16dp"
+        app:layout_constraintTop_toBottomOf="@id/txtAboutTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <TextView
+        android:id="@+id/txtAppName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Electricity Bill Calculator"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginTop="12dp"
+        app:layout_constraintTop_toBottomOf="@id/imgProfile"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <TextView
+        android:id="@+id/txtDescription"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="This application helps users calculate electricity charges based on electricity usage and rebate percentage."
+        android:textSize="14sp"
+        android:gravity="center"
+        android:layout_marginTop="10dp"
+        app:layout_constraintTop_toBottomOf="@id/txtAppName"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <TextView
+        android:id="@+id/txtStudentInfo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Developer: Muhammad Iqhwan bin Khairudin&#10;Student ID: 2024634306&#10;Course Code: CDCS2405B&#10;Course: Bachelor of Information Technology"
+        android:textSize="14sp"
+        android:layout_marginTop="18dp"
+        app:layout_constraintTop_toBottomOf="@id/txtDescription"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <TextView
+        android:id="@+id/txtInstructions"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="How to Use:&#10;1. Select a month.&#10;2. Enter electricity usage in kWh.&#10;3. Select a rebate percentage.&#10;4. Press Calculate to view the bill.&#10;5. Select View Records to manage saved records."
+        android:textSize="14sp"
+        android:layout_marginTop="16dp"
+        app:layout_constraintTop_toBottomOf="@id/txtStudentInfo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <TextView
+        android:id="@+id/txtWebsite"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="https://github.com/yourusername/ElectricityBillCalculator"
+        android:textColor="#0000FF"
+        android:textSize="14sp"
+        android:autoLink="web"
+        android:linksClickable="true"
+        android:layout_marginTop="14dp"
+        app:layout_constraintTop_toBottomOf="@id/txtInstructions"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <TextView
+        android:id="@+id/txtCopyright"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Copyright © 2026 Electricity Bill Calculator. All rights reserved."
+        android:textSize="12sp"
+        android:layout_marginTop="14dp"
+        app:layout_constraintTop_toBottomOf="@id/txtWebsite"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <Button
+        android:id="@+id/btnAboutBack"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Back"
+        android:layout_marginTop="16dp"
+        app:layout_constraintTop_toBottomOf="@id/txtCopyright"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

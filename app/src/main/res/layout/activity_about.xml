@@ -80,7 +80,7 @@
         android:id="@+id/txtWebsite"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:text="https://github.com/yourusername/ElectricityBillCalculator"
+        android:text="https://github.com/Iqhwan26/ElectricityBillCalculator.git"
         android:textColor="#0000FF"
         android:textSize="14sp"
         android:autoLink="web"

@@ -1,5 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+
+    <!-- Application Theme Colors -->
+    <color name="purple_primary">#6750A4</color>
+    <color name="purple_dark">#493477</color>
+    <color name="purple_light">#EADDFF</color>
+
+    <!-- Background and Text Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="background_color">#FAF7FF</color>
+
 </resources>
